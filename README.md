@@ -21,3 +21,5 @@ https://cyclecare-hormonal-h-skb0.bolt.host/
 - Browser-local storage only; no account or backend. Use **Reset demo data** to restore the fictional sample set.
 
 Health information and estimates are for awareness and self-monitoring only, not diagnosis, treatment, or medical advice.
+
+https://drive.google.com/file/d/160fdnirNMiSGc6hGRBQaRu0mpzr9e_gp/view?usp=drive_link 
