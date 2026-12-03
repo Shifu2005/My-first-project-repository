@@ -10,7 +10,7 @@ npm run dev
 ```
 
 To create a production build, run `npm run build`.
-https://cyclecare-hormonal-h-skb0.bolt.host/ 
+
 ## Features
 
 - Dashboard with cycle statistics, an estimate window, cycle-length and symptom charts, and filterable symptom summaries.
@@ -23,3 +23,5 @@ https://cyclecare-hormonal-h-skb0.bolt.host/
 Health information and estimates are for awareness and self-monitoring only, not diagnosis, treatment, or medical advice.
 
 https://drive.google.com/file/d/160fdnirNMiSGc6hGRBQaRu0mpzr9e_gp/view?usp=drive_link 
+
+https://cyclecare-hormonal-h-skb0.bolt.host/ 
